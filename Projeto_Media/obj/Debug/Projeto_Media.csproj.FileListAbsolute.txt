@@ -1,0 +1,7 @@
+D:\home\giovanni_25325\Documents\Projetos\Projeto_Media\bin\Debug\Projeto_Media.exe.config
+D:\home\giovanni_25325\Documents\Projetos\Projeto_Media\bin\Debug\Projeto_Media.exe
+D:\home\giovanni_25325\Documents\Projetos\Projeto_Media\bin\Debug\Projeto_Media.pdb
+D:\home\giovanni_25325\Documents\Projetos\Projeto_Media\obj\Debug\Projeto_Media.csproj.AssemblyReference.cache
+D:\home\giovanni_25325\Documents\Projetos\Projeto_Media\obj\Debug\Projeto_Media.csproj.CoreCompileInputs.cache
+D:\home\giovanni_25325\Documents\Projetos\Projeto_Media\obj\Debug\Projeto_Media.exe
+D:\home\giovanni_25325\Documents\Projetos\Projeto_Media\obj\Debug\Projeto_Media.pdb
